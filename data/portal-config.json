@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "telegramUrl": "https://t.me/+-QNWvXKxCiwzZTU1",
+  "socialLinks": [
+    {
+      "id": "soc_tg_default",
+      "platform": "telegram",
+      "label": "Telegram",
+      "url": "https://t.me/+-QNWvXKxCiwzZTU1"
+    }
+  ],
+  "welcomeRemoved": false,
+  "homeSections": [
+    {
+      "id": "sec_welcome_hero",
+      "sectionType": "welcome",
+      "visible": true,
+      "badge": "Government Exam Mock Test Portal",
+      "title": "Practice Official CBT Mock Tests & PYQ Quizzes",
+      "description": "Open the Test File Manager to browse exam folders and start any Mock Test or PYQ Quiz instantly with bilingual support and detailed PDF score cards.",
+      "buttons": {
+        "fileManager": true,
+        "importJson": true,
+        "telegram": false,
+        "fileManagerSettings": false,
+        "adminStudio": true
+      }
+    }
+  ]
+}
